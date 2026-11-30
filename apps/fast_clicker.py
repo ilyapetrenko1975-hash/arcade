@@ -1,13 +1,13 @@
 import pygame
 import random 
-from apps.config import mv,FPS,WAITS
+from apps.config import mv,FPS,WAITS,BLACK,YELLOW,DARK_BLUE,BACK,RED,GREEN
 pygame.init()
-BLACK = (0,0,0)
-YELLOW = (255,255,0)
-BACK = (200,255,255)
-DARK_BLUE = (0,0,100)
-RED = (255,0,0)
-GREEN = (0,255,0)
+# BLACK = (0,0,0)
+# YELLOW = (255,255,0)
+# BACK = (200,255,255)
+# DARK_BLUE = (0,0,100)
+# RED = (255,0,0)
+# GREEN = (0,255,0)
 
 LABEL = 'CLICK!'
 

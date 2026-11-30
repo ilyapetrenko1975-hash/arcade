@@ -1,5 +1,6 @@
 import pygame
 import random
+from apps.config import FPS
 pygame.init()
 BLACK = (0,0,0)
 YELLOW = (255,255,0)
@@ -28,25 +29,30 @@ answer = TextArea(500,400, color=BLUE)
 answer.set_text('Ответ', fsize=35)
 questions = ['Где находится Кабо-Верде?', 'Сколько голов забил Мбаппе сегодня ночью?', 'Кто получил травму в матче ПСЖ vs Барса из команды ПСЖ?', 'В каком году вышел Angry birds?', 'В каком году роблокс начал умирать и из-за чего?']
 answers = ['Оно находится в Aтлантическом океане, неподалёку с Африкой', 'Он забил 2 гола Барсе', 'Травму получил Хвича, на 6-9 месяцев реaбилетации', 'Он вышел в 2009 году', 'Он начал умирать в мае 2025 года, из-за появления брейнротов' ]
-FPS = 40
-game = True
-a,q = -1, -1  
-while game:
-    for event in pygame.event.get():
-        if event.type == pygame.QUIT:
-            game = False
-        if event.type == pygame.KEYDOWN:
-            if event.key == pygame.K_q:
-                q = random.randint(0,len(questions)-1)
-                question.set_text(questions[q])
-            if event.key == pygame.K_a:
-                a  = random.randint(0, len(answers)-1)
-                answer.set_text(answers[a])
+# FPS = 40
+# game = True
+a,q = -1, -1
 
-    mv.fill(WHITE)
-    question.draw( shift_y=55)
-    answer.draw( shift_y=55)
-    pygame.display.update()
-    clock.tick(FPS)
+def question_funk(game):
+    # global FPS,questions,answers
+
+    while game:
+        for event in pygame.event.get():
+            if event.type == pygame.QUIT:
+                game = False
+            if event.type == pygame.KEYDOWN:
+                if event.key == pygame.K_q:
+                    q = random.randint(0,len(questions)-1)
+                    question.set_text(questions[q])
+                if event.key == pygame.K_a:
+                    a  = random.randint(0, len(answers)-1)
+                    answer.set_text(answers[a])
+
+        mv.fill(WHITE)
+        question.draw( shift_y=55)
+        answer.draw( shift_y=55)
+        pygame.display.update()
+        clock.tick(FPS)
+    return 0 
     
     
