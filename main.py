@@ -3,8 +3,7 @@ from apps.fast_clicker import Label,clicker
 from apps.config import mv,FPS,YELLOW,BACK
 from apps.questions import question_funk
 pygame.init()
-# BLACK = (0,0,0)
-# BACK = (200,255,255)
+
 
 clicker_game = Label(100,100)
 clicker_game.set_text('Fast clicker', fsize=53)
