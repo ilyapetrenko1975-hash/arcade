@@ -12,8 +12,6 @@ question.set_text('Вопрос', fsize=50,color=WHITE)
 
 answer = TextArea(200,400, 1000,150, color=BLUE)
 answer.set_text('Ответ', fsize=50,color=WHITE)
-# questions = ['Где находится Кабо-Верде?', 'Сколько голов забил Мбаппе сегодня ночью?', 'Кто получил травму в матче ПСЖ vs Барса из команды ПСЖ?', 'В каком году вышел Angry birds?', 'В каком году роблокс начал умирать и из-за чего?']
-# answers = ['Оно находится в Aтлантическом океане, неподалёку с Африкой', 'Он забил 2 гола Барсе', 'Травму получил Хвича, на 6-9 месяцев реaбилетации', 'Он вышел в 2009 году', 'Он начал умирать в мае 2025 года, из-за появления брейнротов' ]
 a,q = -1, -1
 data = get_qa()
 
@@ -31,8 +29,8 @@ def question_funk(game):
                     answer.set_text(data['answers'][a],fsize=30,color=WHITE)
 
         mv.fill(BACK)
-        question.draw( shift_y=55)
-        answer.draw( shift_y=55)
+        question.draw(shift_x=10, shift_y=55)
+        answer.draw(shift_x=10, shift_y=55)
         pygame.display.update()
         clock.tick(FPS)
     return 0 
